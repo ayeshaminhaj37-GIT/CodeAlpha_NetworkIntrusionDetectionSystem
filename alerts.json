@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-05-26 15:27:00",
+    "type": "ICMP_FLOOD",
+    "severity": "CRITICAL",
+    "src_ip": "10.132.118.149",
+    "dst_ip": "142.250.205.14",
+    "detail": "ICMP flood: 5 packets from 10.132.118.149",
+    "packet_num": 103
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-05-26 15:27:00",
+    "type": "ICMP_FLOOD",
+    "severity": "CRITICAL",
+    "src_ip": "142.250.205.14",
+    "dst_ip": "10.132.118.149",
+    "detail": "ICMP flood: 5 packets from 142.250.205.14",
+    "packet_num": 104
+  },
+  {
+    "id": 3,
+    "timestamp": "2026-05-26 15:27:05",
+    "type": "ICMP_FLOOD",
+    "severity": "CRITICAL",
+    "src_ip": "10.132.118.149",
+    "dst_ip": "142.250.205.14",
+    "detail": "ICMP flood: 5 packets from 10.132.118.149",
+    "packet_num": 115
+  },
+  {
+    "id": 4,
+    "timestamp": "2026-05-26 15:27:05",
+    "type": "ICMP_FLOOD",
+    "severity": "CRITICAL",
+    "src_ip": "142.250.205.14",
+    "dst_ip": "10.132.118.149",
+    "detail": "ICMP flood: 5 packets from 142.250.205.14",
+    "packet_num": 119
+  }
+]
